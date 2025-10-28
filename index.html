@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO Deal - Interactive Pricing Selector</title>
+    <meta name="description" content="YAY! It's BOGO - Buy One Get One offer with interactive pricing tiers">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">YAY! It's BOGO</h1>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Pricing Options -->
+            <div class="pricing-options">
+                <!-- Option 1: 1 Unit -->
+                <div class="pricing-box" data-option="1">
+                    <div class="pricing-header">
+                        <div class="left-section">
+                            <div class="radio-button">
+                                <div class="radio-inner"></div>
+                            </div>
+                            <div class="option-info">
+                                <span class="units">1 Unit</span>
+                                <span class="badge">10% Off</span>
+                                <span class="standard-price">Standard Price</span>
+                            </div>
+                        </div>
+                        <div class="price-section">
+                            <div class="price">$10.00 USD</div>
+                            <div class="original-price">$24.00 USD</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 2: 2 Units (Most Popular) -->
+                <div class="pricing-box selected" data-option="2">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <div class="left-section">
+                            <div class="radio-button">
+                                <div class="radio-inner"></div>
+                            </div>
+                            <div class="option-info">
+                                <span class="units">2 Unit</span>
+                                <span class="badge">20% Off</span>
+                            </div>
+                        </div>
+                        <div class="price-section">
+                            <div class="price">$18.00 USD</div>
+                            <div class="original-price">$24.00 USD</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Expanded Content -->
+                    <div class="expanded-content">
+                        <div class="item-row">
+                            <span class="item-number">#1</span>
+                            <div class="select-group">
+                                <label>Size</label>
+                                <select class="size-select" data-index="0">
+                                    <option value="XS">XS</option>
+                                    <option value="S" selected>S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="select-group">
+                                <label>Colour</label>
+                                <select class="color-select" data-index="0">
+                                    <option value="Black" selected>Black</option>
+                                    <option value="White">White</option>
+                                    <option value="Blue">Blue</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Colour">Colour</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="item-row">
+                            <span class="item-number">#2</span>
+                            <div class="select-group">
+                                <label>Size</label>
+                                <select class="size-select" data-index="1">
+                                    <option value="XS">XS</option>
+                                    <option value="S" selected>S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="select-group">
+                                <label>Colour</label>
+                                <select class="color-select" data-index="1">
+                                    <option value="Black">Black</option>
+                                    <option value="White">White</option>
+                                    <option value="Blue">Blue</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Colour" selected>Colour</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 3: 3 Units -->
+                <div class="pricing-box" data-option="3">
+                    <div class="pricing-header">
+                        <div class="left-section">
+                            <div class="radio-button">
+                                <div class="radio-inner"></div>
+                            </div>
+                            <div class="option-info">
+                                <span class="units">3 Unit</span>
+                                <span class="badge">30% Off</span>
+                            </div>
+                        </div>
+                        <div class="price-section">
+                            <div class="price">$24.00 USD</div>
+                            <div class="original-price">$24.00 USD</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hidden Expanded Content (will show when selected) -->
+                    <div class="expanded-content" style="display: none;">
+                        <div class="item-row">
+                            <span class="item-number">#1</span>
+                            <div class="select-group">
+                                <label>Size</label>
+                                <select class="size-select" data-index="0">
+                                    <option value="XS">XS</option>
+                                    <option value="S" selected>S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="select-group">
+                                <label>Colour</label>
+                                <select class="color-select" data-index="0">
+                                    <option value="Black" selected>Black</option>
+                                    <option value="White">White</option>
+                                    <option value="Blue">Blue</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Colour">Colour</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="item-row">
+                            <span class="item-number">#2</span>
+                            <div class="select-group">
+                                <label>Size</label>
+                                <select class="size-select" data-index="1">
+                                    <option value="XS">XS</option>
+                                    <option value="S" selected>S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="select-group">
+                                <label>Colour</label>
+                                <select class="color-select" data-index="1">
+                                    <option value="Black">Black</option>
+                                    <option value="White">White</option>
+                                    <option value="Blue">Blue</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Colour">Colour</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="item-row">
+                            <span class="item-number">#3</span>
+                            <div class="select-group">
+                                <label>Size</label>
+                                <select class="size-select" data-index="2">
+                                    <option value="XS">XS</option>
+                                    <option value="S" selected>S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="select-group">
+                                <label>Colour</label>
+                                <select class="color-select" data-index="2">
+                                    <option value="Black">Black</option>
+                                    <option value="White">White</option>
+                                    <option value="Blue">Blue</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Colour">Colour</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="footer-info">
+                    <span class="free-delivery">Free Delivery</span>
+                    <span class="total">Total: <span id="totalPrice">$18.00 USD</span></span>
+                </div>
+                <div class="footer-actions">
+                    <button class="add-to-cart-btn" id="addToCartBtn">
+                        + Add to Cart
+                    </button>
+                    <span class="powered-by">@ Powered by Pumper</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
